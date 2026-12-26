@@ -21,3 +21,11 @@
     font-size: 12px;
   }
 }
+
+.popup__input:focus {
+  outline: none;
+}
+
+.popup__input:focus:not(.popup__input_type_error) {
+  border-bottom-color: currentColor;
+}

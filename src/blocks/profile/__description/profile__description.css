@@ -2,6 +2,7 @@
   font-size: 18px;
   line-height: 22px;
   grid-area: description;
+  overflow-wrap: anywhere;
   margin: 0;
 }
 
